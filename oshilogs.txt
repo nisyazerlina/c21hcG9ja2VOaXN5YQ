@@ -12,65 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nisya =====
-[1]Nisya       |13:08:32 | 30-11-2026| login OK @nisyazerlina | score=3600 rank=2218
-[1]Nisya       |13:08:32 | 30-11-2026| serverTime=2026-11-30T13:08:32.000Z local=2026-11-30T13:08:32.171Z
+[1]Nisya       |20:38:27 | 01-12-2026| login OK @nisyazerlina | score=3750 rank=2132
+[1]Nisya       |20:38:27 | 01-12-2026| serverTime=2026-12-01T20:38:27.000Z local=2026-12-01T20:38:27.951Z
 --> [1]Nisya menjalankan: Claim Daily
-[1]Nisya       |13:08:34 | 30-11-2026| daily ERROR: daily http 503: {"error":"いまPODの記録を読めませんでした。少しあとでもう一度受け取ってください。"}
---> [1]Nisya menjalankan: Auto All Tasks (16 pending)
-[1]Nisya       |13:08:37 | 30-11-2026| [1/16] 4a551cbc (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/nisyazerlina/status/2127389017142794967
-[1]Nisya       |13:08:37 | 30-11-2026| delay 10s...
-[1]Nisya       |13:08:53 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127388866585736635
-[1]Nisya       |13:08:53 | 30-11-2026| delay 10s...
-[1]Nisya       |13:09:10 | 30-11-2026| [3/16] dff7095a (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/nisyazerlina/status/2127388875114655348
-[1]Nisya       |13:09:10 | 30-11-2026| delay 10s...
-[1]Nisya       |13:09:23 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389090792056227
-[1]Nisya       |13:09:23 | 30-11-2026| delay 10s...
-[1]Nisya       |13:09:36 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389201454184810
-[1]Nisya       |13:09:36 | 30-11-2026| delay 10s...
-[1]Nisya       |13:09:48 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389322206112499
-[1]Nisya       |13:09:48 | 30-11-2026| delay 10s...
-[1]Nisya       |13:10:04 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389215976432099
-[1]Nisya       |13:10:04 | 30-11-2026| delay 10s...
-[1]Nisya       |13:10:18 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389356654879238
-[1]Nisya       |13:10:18 | 30-11-2026| delay 10s...
-[1]Nisya       |13:10:32 | 30-11-2026| [9/16] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389356223794915
-[1]Nisya       |13:10:32 | 30-11-2026| delay 10s...
-[1]Nisya       |13:10:46 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389354087330353
-[1]Nisya       |13:10:46 | 30-11-2026| delay 10s...
-[1]Nisya       |13:11:05 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify GAGAL http=503 resp={"error":"混み合っています。数秒おいて、もう一度お試しください。 / The site is busy. Please try again in a few seconds."} | proof=https://x.com/nisyazerlina/status/2127389569032698714
-[1]Nisya       |13:11:05 | 30-11-2026| delay 10s...
-[1]Nisya       |13:11:18 | 30-11-2026| [12/16] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389528357162966
-[1]Nisya       |13:11:18 | 30-11-2026| delay 10s...
-[1]Nisya       |13:11:31 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389707371908020
-[1]Nisya       |13:11:31 | 30-11-2026| delay 10s...
-[1]Nisya       |13:11:44 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389734260418773
-[1]Nisya       |13:11:44 | 30-11-2026| delay 10s...
-[1]Nisya       |13:11:58 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389888967380072
-[1]Nisya       |13:11:58 | 30-11-2026| delay 10s...
-[1]Nisya       |13:12:12 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nisyazerlina/status/2127389888600107218
-[1]Nisya       |13:12:12 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nisya       |13:12:18 | 30-11-2026| [1/1] 4a551cbc (reply) verify GAGAL http=429 resp={"error":"提出の間隔を10秒ほどあけて、もう一度お試しください。"} | proof=https://x.com/nisyazerlina/status/2127389774184860031
+[1]Nisya       |20:38:29 | 01-12-2026| daily: OK +10 poin score=3760
+--> [1]Nisya menjalankan: Auto All Tasks (5 pending)
+[1]Nisya       |20:38:31 | 01-12-2026| [1/5] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nisyazerlina/status/2127864400396970296
+[1]Nisya       |20:38:31 | 01-12-2026| delay 10s...
+[1]Nisya       |20:38:42 | 01-12-2026| [2/5] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nisyazerlina/status/2127864705840575923
+[1]Nisya       |20:38:42 | 01-12-2026| delay 10s...
+[1]Nisya       |20:38:54 | 01-12-2026| [3/5] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nisyazerlina/status/2127864641089132775
+[1]Nisya       |20:38:54 | 01-12-2026| delay 10s...
+[1]Nisya       |20:39:06 | 01-12-2026| [4/5] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nisyazerlina/status/2127864514416921719
+[1]Nisya       |20:39:06 | 01-12-2026| delay 10s...
+[1]Nisya       |20:39:17 | 01-12-2026| [5/5] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nisyazerlina/status/2127864571415838303
+[1]Nisya       |20:39:17 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nisya       |20:39:18 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/nisyazerlina/status/2127864572722503197
 --> [1]Nisya menjalankan: Watch Anime
-[1]Nisya       |13:12:19 | 30-11-2026| watch: semua video sudah completed
+[1]Nisya       |20:39:18 | 01-12-2026| watch: semua video sudah completed
 --> [1]Nisya menjalankan: Read Article
-[1]Nisya       |13:12:23 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Nisya       |13:12:24 | 30-11-2026| mint eligibility: {"userId":"2011467283777064960","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nisyazerlina","status":"submitted","revision":"a29def7a-e433-40fb-afd2-3913a2979
-[1]Nisya       |13:12:24 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Nisya       |20:39:20 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Nisya       |20:39:20 | 01-12-2026| mint eligibility: {"userId":"2011467283777064960","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nisyazerlina","status":"submitted","revision":"a29def7a-e433-40fb-afd2-3913a2979
+[1]Nisya       |20:39:20 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Nisya menjalankan: Quiz Anime
 --> [1]Nisya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nisya       |13:12:26 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Nisya       |13:12:27 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Nisya       |13:12:27 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Nisya       |13:12:27 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nisya       |20:39:22 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nisya menjalankan: Claim Missions
-[1]Nisya       |13:12:27 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Nisya       |13:12:27 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Nisya       |13:12:27 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nisya       |20:39:22 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nisya menjalankan: Check Eligibility
 
 --- eligibility [1]Nisya ---
-  @nisyazerlina | score=3600 rank=2218
-  tasks    [####----------------] 4/20
+  @nisyazerlina | score=3750 rank=2132
+  tasks    [###############-----] 17/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -81,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nisya menjalankan: Read Manga
-[1]Nisya       |13:12:31 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Nisya       |20:39:25 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nisya menjalankan: Get Gift
-[1]Nisya       |13:12:36 | 30-11-2026| gift: 3/12 belum diterima
-[1]Nisya       |13:12:37 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nisya       |13:12:41 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nisya       |13:12:44 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisya       |20:39:27 | 01-12-2026| gift: 3/12 belum diterima
+[1]Nisya       |20:39:27 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisya       |20:39:30 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nisya       |20:39:32 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nisya menjalankan: Setup Profile
-[1]Nisya       |13:12:48 | 30-11-2026| profile: bio="https://x.com/nisyazerlina" fav=kagura rewardAt=1791712273
-[1]Nisya       |13:12:48 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Nisya       |20:39:35 | 01-12-2026| profile: bio="https://x.com/nisyazerlina" fav=kagura rewardAt=1791712273
+[1]Nisya       |20:39:35 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nisya menjalankan: Bind Wallet
-[1]Nisya       |13:12:49 | 30-11-2026| wallet: sudah terikat 3H7Ws4JHJQ... (solana)
+[1]Nisya       |20:39:35 | 01-12-2026| wallet: sudah terikat 3H7Ws4JHJQ... (solana)
 
 == RINGKASAN ==
-- Nisya: daily=- | tasks OK 13/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nisya: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
